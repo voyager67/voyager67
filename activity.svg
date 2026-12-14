@@ -79,7 +79,7 @@
 <rect x="567" y="145" width="54" height="12" rx="2" fill="#21262d"><title>2026-11-17: 0 public activity units</title></rect>
 <rect x="567" y="161" width="54" height="12" rx="2" fill="#21262d"><title>2026-11-18: 0 public activity units</title></rect>
 <rect x="567" y="177" width="54" height="12" rx="2" fill="#21262d"><title>2026-11-19: 0 public activity units</title></rect>
-<rect x="567" y="193" width="54" height="12" rx="2" fill="#3b2e5f"><title>2026-11-20: 4 public activity units</title></rect>
+<rect x="567" y="193" width="54" height="12" rx="2" fill="#3b2e5f"><title>2026-11-20: 3 public activity units</title></rect>
 <rect x="567" y="209" width="54" height="12" rx="2" fill="#21262d"><title>2026-11-21: 0 public activity units</title></rect>
 <rect x="567" y="225" width="54" height="12" rx="2" fill="#3b2e5f"><title>2026-11-22: 9 public activity units</title></rect>
 <rect x="626" y="129" width="54" height="12" rx="2" fill="#21262d"><title>2026-11-23: 0 public activity units</title></rect>
@@ -111,29 +111,29 @@
 <text x="35" y="302" fill="#c9d1d9" font-size="10" font-weight="600" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">COMMITS</text>
 <rect x="190" y="290" width="705" height="12" rx="6" fill="#21262d"/>
 <rect x="190" y="290" width="705" height="12" rx="6" fill="#a78bfa"/>
-<text x="930" y="301" fill="#f0f6fc" font-size="11" font-weight="700" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">72</text>
+<text x="930" y="301" fill="#f0f6fc" font-size="11" font-weight="700" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">71</text>
 <text x="35" y="336" fill="#c9d1d9" font-size="10" font-weight="600" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">PULL REQUESTS</text>
 <rect x="190" y="324" width="705" height="12" rx="6" fill="#21262d"/>
 <rect x="190" y="324" width="19" height="12" rx="6" fill="#58a6ff"/>
 <text x="930" y="335" fill="#f0f6fc" font-size="11" font-weight="700" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">2</text>
 <text x="35" y="370" fill="#c9d1d9" font-size="10" font-weight="600" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">ISSUES</text>
 <rect x="190" y="358" width="705" height="12" rx="6" fill="#21262d"/>
-<rect x="190" y="358" width="0" height="12" rx="6" fill="#f2cc60"/>
-<text x="930" y="369" fill="#f0f6fc" font-size="11" font-weight="700" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">0</text>
+<rect x="190" y="358" width="9" height="12" rx="6" fill="#f2cc60"/>
+<text x="930" y="369" fill="#f0f6fc" font-size="11" font-weight="700" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">1</text>
 <text x="35" y="404" fill="#c9d1d9" font-size="10" font-weight="600" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">REVIEWS</text>
 <rect x="190" y="392" width="705" height="12" rx="6" fill="#21262d"/>
 <rect x="190" y="392" width="0" height="12" rx="6" fill="#3fb950"/>
 <text x="930" y="403" fill="#f0f6fc" font-size="11" font-weight="700" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">0</text>
 <text x="35" y="438" fill="#c9d1d9" font-size="10" font-weight="600" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">OTHER</text>
 <rect x="190" y="426" width="705" height="12" rx="6" fill="#21262d"/>
-<rect x="190" y="426" width="48" height="12" rx="6" fill="#8b949e"/>
+<rect x="190" y="426" width="49" height="12" rx="6" fill="#8b949e"/>
 <text x="930" y="437" fill="#f0f6fc" font-size="11" font-weight="700" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">5</text>
 <text x="34" y="482" fill="#8b949e" font-size="11" font-weight="600" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">WEEKLY FLOW</text>
 <text x="190" y="527" fill="#6e7681" font-size="8" font-weight="500" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">14 Sep</text>
 <text x="354" y="527" fill="#6e7681" font-size="8" font-weight="500" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">05 Oct</text>
 <text x="519" y="527" fill="#6e7681" font-size="8" font-weight="500" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">26 Oct</text>
 <rect x="629.4" y="518.7" width="45.9" height="1.3" rx="2" fill="#8b949e"/>
-<rect x="684.3" y="503.0" width="45.9" height="17.0" rx="2" fill="#a78bfa"/>
+<rect x="684.3" y="504.3" width="45.9" height="15.7" rx="2" fill="#a78bfa"/>
 <text x="684" y="527" fill="#6e7681" font-size="8" font-weight="500" font-family="Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">16 Nov</text>
 <rect x="739.2" y="458.5" width="45.9" height="61.5" rx="2" fill="#a78bfa"/>
 <rect x="739.2" y="455.9" width="45.9" height="2.6" rx="2" fill="#58a6ff"/>
