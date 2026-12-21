@@ -8,6 +8,8 @@
 
 **Student ML Researcher exploring how intelligent systems reason, plan, and verify — not just generate more tokens.**
 
+**Contact:** [harshsingh200804@gmail.com](mailto:harshsingh200804@gmail.com) — for conversations, research discussions, and collaborations.
+
 <p>
   <a href="#projects-and-repositories">PROJECTS</a> &nbsp;·&nbsp;
   <a href="#technical-toolkit">TECHNICAL TOOLKIT</a> &nbsp;·&nbsp;
