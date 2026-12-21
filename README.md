@@ -39,7 +39,11 @@ Evidence-grounded agent architectures, trace-based evaluation, tool governance, 
 
 ## Projects and Repositories
 
-A selected map of my work across AI research, agent engineering, specialist toolkits, and applied systems.
+A complete index of my public repositories, grouped by research area, engineering focus, and application. Archived projects are labeled.
+
+### AI Evaluation and Measurement
+
+- **[Mensura](https://github.com/voyager67/Mensura)** — A measurement-theoretic LLM/ML evaluation platform with crossed-facet statistical models, variance decomposition, power analysis, evaluation confidence intervals, and an integrated dashboard.
 
 ### AI Reasoning and Machine Learning
 
@@ -50,6 +54,7 @@ A selected map of my work across AI research, agent engineering, specialist tool
 ### Agentic Engineering and Developer Tools
 
 - **[AI Agent Engineering Toolkit](https://github.com/voyager67/Agent-Engineering-Toolkit)** — A portable library of agent skills, specialist roles, and workflow templates for software engineering, research, testing, and technical delivery.
+- **[Recursive Self-Improvement Skills](https://github.com/voyager67/Recursive-Self-Improvement-Skills)** — A Python framework for bounded recursive improvement in AI agents, with contract-verified skill evolution, sandboxed execution, regression-gated evaluation, versioning, and rollback.
 - **[LaunchCrew](https://github.com/voyager67/Launchcrew)** — A Codex-first, spec-driven toolkit for turning product ideas into scoped plans, delegated implementation, verified changes, and clear handoffs.
 - **[Claude Garage](https://github.com/voyager67/Claude-Garage)** — A Claude Code plugin that brings structured startup-style workflows to planning, parallel building, testing, auditing, and shipping.
 - **[Implicit State Machines](https://github.com/voyager67/Implicit-State-Machines)** — Agent workflows for finding hidden application lifecycles and refactoring fragile, boolean-heavy state into explicit, testable models.
@@ -75,6 +80,10 @@ A selected map of my work across AI research, agent engineering, specialist tool
 ### Security and Inspection Tools
 
 - **[HoneyPot Guard](https://github.com/voyager67/HoneyPot-Guard)** — A local-first pre-commit scanner for leaked secrets, suspicious outbound endpoints, and risky code patterns.
+
+### Profile Infrastructure
+
+- **[GitHub Profile Repository](https://github.com/voyager67/voyager67)** — The source repository for this profile README and its supporting visual and GitHub activity assets.
 
 ## Technical Toolkit
 
