@@ -43,6 +43,8 @@ A selected map of my work across AI research, agent engineering, specialist tool
 
 ### AI Reasoning and Machine Learning
 
+- **[ReasonTree](https://github.com/voyager67/ReasonTree)** — A local-first, model-agnostic Tree-of-Thought search and evaluation framework featuring BFS, DFS, diversity-aware Beam Search, MCTS, independent task verifiers, and reproducible research experiments.
+
 - **[Recursive Self-Improvement Skills](https://github.com/voyager67/Recursive-Self-Improvement-Skills)** — A research framework for bounded self-improvement of AI-agent skills, with sandboxed evolution, evaluation, and rollback.
 - **[Mensura](https://github.com/voyager67/Mensura)** — A measurement-theoretic platform for reliable LLM/ML evaluation, statistical analysis, and evaluation optimization.
 - **[Argumentum Research Orchestra](https://github.com/voyager67/Argumentum-Research-Orchestra)** — A self-hosted, multi-agent research infrastructure for literature discovery, evidence synthesis, methodological critique, and reproducible manuscript workflows.
