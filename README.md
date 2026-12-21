@@ -11,7 +11,6 @@
 <p>
   <a href="#projects-and-repositories">PROJECTS</a> &nbsp;·&nbsp;
   <a href="#technical-toolkit">TECHNICAL TOOLKIT</a> &nbsp;·&nbsp;
-  <a href="#github-activity">GITHUB ACTIVITY</a>
 </p>
 
 </div>
@@ -120,8 +119,3 @@ A selected map of my work across AI research, agent engineering, specialist tool
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-## GitHub Activity
-
-<p align="center">
-  <img src="./activity.svg" alt="Live-updating visual summary of public GitHub commits, pull requests, issues, and reviews" width="100%" />
-</p>
