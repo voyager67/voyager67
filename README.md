@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-hero.svg" alt="Abstract network visualization representing connected ideas and reasoning paths" width="100%" />
+<img src="profile-hero.gif" alt="Subtly animated abstract network visualization representing connected ideas and reasoning paths" width="100%" />
 
 # Harsh Singh
 
@@ -27,6 +27,8 @@ My primary focus is **hierarchical reasoning methods, inference-time computation
 
 I value reproducibility, careful experimentation, and evidence-backed engineering.
 
+---
+
 ## Research Directions
 
 ### 01 · Hierarchical Reasoning Methods
@@ -37,6 +39,8 @@ Controlled experiments, benchmark and evaluation-set design, model comparisons, 
 
 ### 03 · Reliable Agentic Systems
 Evidence-grounded agent architectures, trace-based evaluation, tool governance, execution safety, security, and system reliability.
+
+---
 
 ## Projects and Repositories
 
@@ -80,6 +84,8 @@ A selected map of my work across AI research, agent engineering, specialist tool
 ### Security and Inspection Tools
 
 - **[HoneyPot Guard](https://github.com/voyager67/HoneyPot-Guard)** — A local-first pre-commit scanner for leaked secrets, suspicious outbound endpoints, and risky code patterns.
+
+---
 
 ## Technical Toolkit
 
